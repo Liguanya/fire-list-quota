@@ -217,6 +217,17 @@ window.ELEC_PRICES = {
   bvrWireNote: 'BVR 铜芯聚氯乙烯绝缘软电线（单芯，元/m，除税）',
   rvsWireNote: 'RVS 铜芯双绞软线（2芯，元/m，除税）',
   bridgeNote: '钢制槽式电缆桥架（元/m，除税）',
+  metalHoseNote: '包塑金属软管（元/m，除税）',
+  junctionBoxNote: '86 型暗装接线盒（元/个，除税）',
+  metalHose: {
+      15: 3.6,
+      20: 4.2,
+      25: 5.4,
+      32: 6.8,
+      40: 8.2,
+      50: 10.5,
+    },
+  junctionBox: { price: 3.5 },
   steelConduit: {
       15: 5.31,
       20: 6.8,
@@ -341,6 +352,8 @@ window.FIRE_DEVICE_PRICES = {
     backupPower:  { label: '备用电源及电池主机', unit: '台', price: 3200, source: 'market', brand: '海湾GST/理士（消防报警备用电源 24V/50Ah）' },
     integrated:   { label: '报警联动一体机', unit: '台', source: 'market', brand: '海湾GST/北大青鸟（报警联动一体机）',
                     tiers: [ { max: 500, price: 12000 }, { max: 1000, price: 18000 }, { max: 2000, price: 26000 }, { max: 99999, price: 36000 } ] },
+    releaseLamp:  { label: '放气指示灯', unit: '个', price: 65, source: 'market', brand: '海湾GST/北大青鸟（气体灭火放气警示灯 DC24V）' },
+    doorLamp:     { label: '门状态指示灯', unit: '个', price: 85, source: 'market', brand: '海湾GST/北大青鸟（防火门门状态指示灯 DC24V）' },
     cabinet:      { label: '机柜', unit: '台', source: 'market', brand: '国产中高档（19英寸标准机柜）',
                     tiers: [ { max: 12, price: 850 }, { max: 42, price: 2400 } ] }
   },
